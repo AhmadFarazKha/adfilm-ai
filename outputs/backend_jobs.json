@@ -1,0 +1,1101 @@
+{
+  "product_name": "AuraPods Pro",
+  "scene_count": 8,
+  "assembly": "Render one clip per scene on your chosen backend, then stitch in timeline order (ffmpeg concat), lay the voiceover + music underneath, and burn or side-load subtitles.srt.",
+  "backends": {
+    "wan22": {
+      "notes": {
+        "model": "Wan2.2-TI2V-5B (or Wan2.2-T2V-A14B for higher quality)",
+        "license": "Apache-2.0 (Wan-AI / Alibaba)",
+        "hardware": "TI2V-5B runs on ~24 GB VRAM with offloading; A14B wants 40-80 GB or a hosted GPU.",
+        "notes": "Submit each job with the official Wan 2.2 inference script / Diffusers pipeline; stitch scenes with ffmpeg."
+      },
+      "jobs": [
+        {
+          "job_id": "scene-01-hook",
+          "backend": "wan22",
+          "model": "Wan2.2-TI2V-5B",
+          "task": "ti2v-5B",
+          "prompt": "Cinematic commercial film shot, Extreme close-up on AuraPods Pro in dramatic light; a hand reaches in and the world around it falls silent. Camera: slow dolly-in. Lighting: low-key cinematic lighting, soft rim light, gentle haze. Lens: 35mm anamorphic, shallow depth of field. Colour grade: teal-and-amber film grade, lifted blacks. Product: AuraPods Pro (wireless earbuds), identical design in every shot. Photorealistic, smooth natural motion, 16:9 framing.",
+          "negative_prompt": "watermark, on-screen text, subtitles, distorted hands, extra fingers, morphing logo, warped product, blurry, low quality, flickering, duplicate objects, deformed faces",
+          "size": "1280*720",
+          "frame_num": 61,
+          "fps": 24,
+          "sample_steps": 30,
+          "sample_guide_scale": 5.0,
+          "seed": 307596795,
+          "output_file": "scene_01.mp4",
+          "timeline": {
+            "start_seconds": 0.0,
+            "end_seconds": 2.5
+          }
+        },
+        {
+          "job_id": "scene-02-problem",
+          "backend": "wan22",
+          "model": "Wan2.2-TI2V-5B",
+          "task": "ti2v-5B",
+          "prompt": "Cinematic commercial film shot, busy commuters and remote workers struggling with the old way \u2014 frustrated, distracted, losing time. Camera: tracking shot. Lighting: low-key cinematic lighting, soft rim light, gentle haze. Lens: 35mm anamorphic, shallow depth of field. Colour grade: teal-and-amber film grade, lifted blacks. Product: AuraPods Pro (wireless earbuds), identical design in every shot. Photorealistic, smooth natural motion, 16:9 framing.",
+          "negative_prompt": "watermark, on-screen text, subtitles, distorted hands, extra fingers, morphing logo, warped product, blurry, low quality, flickering, duplicate objects, deformed faces",
+          "size": "1280*720",
+          "frame_num": 97,
+          "fps": 24,
+          "sample_steps": 30,
+          "sample_guide_scale": 5.0,
+          "seed": 2132179747,
+          "output_file": "scene_02.mp4",
+          "timeline": {
+            "start_seconds": 2.5,
+            "end_seconds": 6.5
+          }
+        },
+        {
+          "job_id": "scene-03-reveal",
+          "backend": "wan22",
+          "model": "Wan2.2-TI2V-5B",
+          "task": "ti2v-5B",
+          "prompt": "Cinematic commercial film shot, AuraPods Pro revealed hero-style on a clean surface, light sweeping across its finish as the camera pushes in. Camera: crane reveal. Lighting: low-key cinematic lighting, soft rim light, gentle haze. Lens: 35mm anamorphic, shallow depth of field. Colour grade: teal-and-amber film grade, lifted blacks. Product: AuraPods Pro (wireless earbuds), identical design in every shot. Photorealistic, smooth natural motion, 16:9 framing.",
+          "negative_prompt": "watermark, on-screen text, subtitles, distorted hands, extra fingers, morphing logo, warped product, blurry, low quality, flickering, duplicate objects, deformed faces",
+          "size": "1280*720",
+          "frame_num": 97,
+          "fps": 24,
+          "sample_steps": 30,
+          "sample_guide_scale": 5.0,
+          "seed": 971848932,
+          "output_file": "scene_03.mp4",
+          "timeline": {
+            "start_seconds": 6.5,
+            "end_seconds": 10.5
+          }
+        },
+        {
+          "job_id": "scene-04-benefit",
+          "backend": "wan22",
+          "model": "Wan2.2-TI2V-5B",
+          "task": "ti2v-5B",
+          "prompt": "Cinematic commercial film shot, In-use demonstration of AuraPods Pro: adaptive noise cancelling that silences the city. Real hands, real environment, visible result. Camera: slow orbit. Lighting: low-key cinematic lighting, soft rim light, gentle haze. Lens: 35mm anamorphic, shallow depth of field. Colour grade: teal-and-amber film grade, lifted blacks. Product: AuraPods Pro (wireless earbuds), identical design in every shot. Photorealistic, smooth natural motion, 16:9 framing.",
+          "negative_prompt": "watermark, on-screen text, subtitles, distorted hands, extra fingers, morphing logo, warped product, blurry, low quality, flickering, duplicate objects, deformed faces",
+          "size": "1280*720",
+          "frame_num": 97,
+          "fps": 24,
+          "sample_steps": 30,
+          "sample_guide_scale": 5.0,
+          "seed": 320602893,
+          "output_file": "scene_04.mp4",
+          "timeline": {
+            "start_seconds": 10.5,
+            "end_seconds": 14.5
+          }
+        },
+        {
+          "job_id": "scene-05-benefit",
+          "backend": "wan22",
+          "model": "Wan2.2-TI2V-5B",
+          "task": "ti2v-5B",
+          "prompt": "Cinematic commercial film shot, In-use demonstration of AuraPods Pro: 40 hours of battery with the charging case. Real hands, real environment, visible result. Camera: slow dolly-in. Lighting: low-key cinematic lighting, soft rim light, gentle haze. Lens: 35mm anamorphic, shallow depth of field. Colour grade: teal-and-amber film grade, lifted blacks. Product: AuraPods Pro (wireless earbuds), identical design in every shot. Photorealistic, smooth natural motion, 16:9 framing.",
+          "negative_prompt": "watermark, on-screen text, subtitles, distorted hands, extra fingers, morphing logo, warped product, blurry, low quality, flickering, duplicate objects, deformed faces",
+          "size": "1280*720",
+          "frame_num": 109,
+          "fps": 24,
+          "sample_steps": 30,
+          "sample_guide_scale": 5.0,
+          "seed": 1306432602,
+          "output_file": "scene_05.mp4",
+          "timeline": {
+            "start_seconds": 14.5,
+            "end_seconds": 19.0
+          }
+        },
+        {
+          "job_id": "scene-06-benefit",
+          "backend": "wan22",
+          "model": "Wan2.2-TI2V-5B",
+          "task": "ti2v-5B",
+          "prompt": "Cinematic commercial film shot, In-use demonstration of AuraPods Pro: studio-clear calls with AI voice isolation. Real hands, real environment, visible result. Camera: tracking shot. Lighting: low-key cinematic lighting, soft rim light, gentle haze. Lens: 35mm anamorphic, shallow depth of field. Colour grade: teal-and-amber film grade, lifted blacks. Product: AuraPods Pro (wireless earbuds), identical design in every shot. Photorealistic, smooth natural motion, 16:9 framing.",
+          "negative_prompt": "watermark, on-screen text, subtitles, distorted hands, extra fingers, morphing logo, warped product, blurry, low quality, flickering, duplicate objects, deformed faces",
+          "size": "1280*720",
+          "frame_num": 109,
+          "fps": 24,
+          "sample_steps": 30,
+          "sample_guide_scale": 5.0,
+          "seed": 1987251316,
+          "output_file": "scene_06.mp4",
+          "timeline": {
+            "start_seconds": 19.0,
+            "end_seconds": 23.5
+          }
+        },
+        {
+          "job_id": "scene-07-lifestyle",
+          "backend": "wan22",
+          "model": "Wan2.2-TI2V-5B",
+          "task": "ti2v-5B",
+          "prompt": "Cinematic commercial film shot, busy commuters and remote workers enjoying the result in everyday life, relaxed and confident, AuraPods Pro naturally in frame. Camera: crane reveal. Lighting: low-key cinematic lighting, soft rim light, gentle haze. Lens: 35mm anamorphic, shallow depth of field. Colour grade: teal-and-amber film grade, lifted blacks. Product: AuraPods Pro (wireless earbuds), identical design in every shot. Photorealistic, smooth natural motion, 16:9 framing.",
+          "negative_prompt": "watermark, on-screen text, subtitles, distorted hands, extra fingers, morphing logo, warped product, blurry, low quality, flickering, duplicate objects, deformed faces",
+          "size": "1280*720",
+          "frame_num": 85,
+          "fps": 24,
+          "sample_steps": 30,
+          "sample_guide_scale": 5.0,
+          "seed": 1200257207,
+          "output_file": "scene_07.mp4",
+          "timeline": {
+            "start_seconds": 23.5,
+            "end_seconds": 27.0
+          }
+        },
+        {
+          "job_id": "scene-08-cta",
+          "backend": "wan22",
+          "model": "Wan2.2-TI2V-5B",
+          "task": "ti2v-5B",
+          "prompt": "Cinematic commercial film shot, End card: AuraPods Pro centred on brand background, logo space above, gentle light sweep, hold for readability. Camera: slow orbit. Lighting: low-key cinematic lighting, soft rim light, gentle haze. Lens: 35mm anamorphic, shallow depth of field. Colour grade: teal-and-amber film grade, lifted blacks. Product: AuraPods Pro (wireless earbuds), identical design in every shot. Photorealistic, smooth natural motion, 16:9 framing.",
+          "negative_prompt": "watermark, on-screen text, subtitles, distorted hands, extra fingers, morphing logo, warped product, blurry, low quality, flickering, duplicate objects, deformed faces",
+          "size": "1280*720",
+          "frame_num": 73,
+          "fps": 24,
+          "sample_steps": 30,
+          "sample_guide_scale": 5.0,
+          "seed": 1151100095,
+          "output_file": "scene_08.mp4",
+          "timeline": {
+            "start_seconds": 27.0,
+            "end_seconds": 30.0
+          }
+        }
+      ]
+    },
+    "ltx_comfyui": {
+      "notes": {
+        "model": "LTX-Video (Lightricks) via ComfyUI",
+        "license": "LTX-Video open weights licence (check model card); ComfyUI is GPL-3.0",
+        "hardware": "LTX is comparatively light: ~12-16 GB VRAM at 720p.",
+        "notes": "Jobs are ComfyUI API-format node graphs; POST them to http://127.0.0.1:8188/prompt on your ComfyUI instance."
+      },
+      "jobs": [
+        {
+          "job_id": "scene-01-hook",
+          "backend": "ltx_comfyui",
+          "submit_to": "POST http://127.0.0.1:8188/prompt",
+          "prompt_graph": {
+            "1": {
+              "class_type": "CheckpointLoaderSimple",
+              "inputs": {
+                "ckpt_name": "ltx-video.safetensors"
+              }
+            },
+            "2": {
+              "class_type": "CLIPTextEncode",
+              "inputs": {
+                "text": "Cinematic commercial film shot, Extreme close-up on AuraPods Pro in dramatic light; a hand reaches in and the world around it falls silent. Camera: slow dolly-in. Lighting: low-key cinematic lighting, soft rim light, gentle haze. Lens: 35mm anamorphic, shallow depth of field. Colour grade: teal-and-amber film grade, lifted blacks. Product: AuraPods Pro (wireless earbuds), identical design in every shot. Photorealistic, smooth natural motion, 16:9 framing.",
+                "clip": [
+                  "1",
+                  1
+                ]
+              }
+            },
+            "3": {
+              "class_type": "CLIPTextEncode",
+              "inputs": {
+                "text": "watermark, on-screen text, subtitles, distorted hands, extra fingers, morphing logo, warped product, blurry, low quality, flickering, duplicate objects, deformed faces",
+                "clip": [
+                  "1",
+                  1
+                ]
+              }
+            },
+            "4": {
+              "class_type": "EmptyLTXVLatentVideo",
+              "inputs": {
+                "width": 1280,
+                "height": 720,
+                "length": 61,
+                "batch_size": 1
+              }
+            },
+            "5": {
+              "class_type": "KSampler",
+              "inputs": {
+                "seed": 307596795,
+                "steps": 30,
+                "cfg": 3.0,
+                "sampler_name": "euler",
+                "scheduler": "simple",
+                "denoise": 1.0,
+                "model": [
+                  "1",
+                  0
+                ],
+                "positive": [
+                  "2",
+                  0
+                ],
+                "negative": [
+                  "3",
+                  0
+                ],
+                "latent_image": [
+                  "4",
+                  0
+                ]
+              }
+            },
+            "6": {
+              "class_type": "VAEDecode",
+              "inputs": {
+                "samples": [
+                  "5",
+                  0
+                ],
+                "vae": [
+                  "1",
+                  2
+                ]
+              }
+            },
+            "7": {
+              "class_type": "SaveAnimatedWEBP",
+              "inputs": {
+                "images": [
+                  "6",
+                  0
+                ],
+                "fps": 24,
+                "filename_prefix": "scene_01"
+              }
+            }
+          },
+          "timeline": {
+            "start_seconds": 0.0,
+            "end_seconds": 2.5
+          }
+        },
+        {
+          "job_id": "scene-02-problem",
+          "backend": "ltx_comfyui",
+          "submit_to": "POST http://127.0.0.1:8188/prompt",
+          "prompt_graph": {
+            "1": {
+              "class_type": "CheckpointLoaderSimple",
+              "inputs": {
+                "ckpt_name": "ltx-video.safetensors"
+              }
+            },
+            "2": {
+              "class_type": "CLIPTextEncode",
+              "inputs": {
+                "text": "Cinematic commercial film shot, busy commuters and remote workers struggling with the old way \u2014 frustrated, distracted, losing time. Camera: tracking shot. Lighting: low-key cinematic lighting, soft rim light, gentle haze. Lens: 35mm anamorphic, shallow depth of field. Colour grade: teal-and-amber film grade, lifted blacks. Product: AuraPods Pro (wireless earbuds), identical design in every shot. Photorealistic, smooth natural motion, 16:9 framing.",
+                "clip": [
+                  "1",
+                  1
+                ]
+              }
+            },
+            "3": {
+              "class_type": "CLIPTextEncode",
+              "inputs": {
+                "text": "watermark, on-screen text, subtitles, distorted hands, extra fingers, morphing logo, warped product, blurry, low quality, flickering, duplicate objects, deformed faces",
+                "clip": [
+                  "1",
+                  1
+                ]
+              }
+            },
+            "4": {
+              "class_type": "EmptyLTXVLatentVideo",
+              "inputs": {
+                "width": 1280,
+                "height": 720,
+                "length": 97,
+                "batch_size": 1
+              }
+            },
+            "5": {
+              "class_type": "KSampler",
+              "inputs": {
+                "seed": 2132179747,
+                "steps": 30,
+                "cfg": 3.0,
+                "sampler_name": "euler",
+                "scheduler": "simple",
+                "denoise": 1.0,
+                "model": [
+                  "1",
+                  0
+                ],
+                "positive": [
+                  "2",
+                  0
+                ],
+                "negative": [
+                  "3",
+                  0
+                ],
+                "latent_image": [
+                  "4",
+                  0
+                ]
+              }
+            },
+            "6": {
+              "class_type": "VAEDecode",
+              "inputs": {
+                "samples": [
+                  "5",
+                  0
+                ],
+                "vae": [
+                  "1",
+                  2
+                ]
+              }
+            },
+            "7": {
+              "class_type": "SaveAnimatedWEBP",
+              "inputs": {
+                "images": [
+                  "6",
+                  0
+                ],
+                "fps": 24,
+                "filename_prefix": "scene_02"
+              }
+            }
+          },
+          "timeline": {
+            "start_seconds": 2.5,
+            "end_seconds": 6.5
+          }
+        },
+        {
+          "job_id": "scene-03-reveal",
+          "backend": "ltx_comfyui",
+          "submit_to": "POST http://127.0.0.1:8188/prompt",
+          "prompt_graph": {
+            "1": {
+              "class_type": "CheckpointLoaderSimple",
+              "inputs": {
+                "ckpt_name": "ltx-video.safetensors"
+              }
+            },
+            "2": {
+              "class_type": "CLIPTextEncode",
+              "inputs": {
+                "text": "Cinematic commercial film shot, AuraPods Pro revealed hero-style on a clean surface, light sweeping across its finish as the camera pushes in. Camera: crane reveal. Lighting: low-key cinematic lighting, soft rim light, gentle haze. Lens: 35mm anamorphic, shallow depth of field. Colour grade: teal-and-amber film grade, lifted blacks. Product: AuraPods Pro (wireless earbuds), identical design in every shot. Photorealistic, smooth natural motion, 16:9 framing.",
+                "clip": [
+                  "1",
+                  1
+                ]
+              }
+            },
+            "3": {
+              "class_type": "CLIPTextEncode",
+              "inputs": {
+                "text": "watermark, on-screen text, subtitles, distorted hands, extra fingers, morphing logo, warped product, blurry, low quality, flickering, duplicate objects, deformed faces",
+                "clip": [
+                  "1",
+                  1
+                ]
+              }
+            },
+            "4": {
+              "class_type": "EmptyLTXVLatentVideo",
+              "inputs": {
+                "width": 1280,
+                "height": 720,
+                "length": 97,
+                "batch_size": 1
+              }
+            },
+            "5": {
+              "class_type": "KSampler",
+              "inputs": {
+                "seed": 971848932,
+                "steps": 30,
+                "cfg": 3.0,
+                "sampler_name": "euler",
+                "scheduler": "simple",
+                "denoise": 1.0,
+                "model": [
+                  "1",
+                  0
+                ],
+                "positive": [
+                  "2",
+                  0
+                ],
+                "negative": [
+                  "3",
+                  0
+                ],
+                "latent_image": [
+                  "4",
+                  0
+                ]
+              }
+            },
+            "6": {
+              "class_type": "VAEDecode",
+              "inputs": {
+                "samples": [
+                  "5",
+                  0
+                ],
+                "vae": [
+                  "1",
+                  2
+                ]
+              }
+            },
+            "7": {
+              "class_type": "SaveAnimatedWEBP",
+              "inputs": {
+                "images": [
+                  "6",
+                  0
+                ],
+                "fps": 24,
+                "filename_prefix": "scene_03"
+              }
+            }
+          },
+          "timeline": {
+            "start_seconds": 6.5,
+            "end_seconds": 10.5
+          }
+        },
+        {
+          "job_id": "scene-04-benefit",
+          "backend": "ltx_comfyui",
+          "submit_to": "POST http://127.0.0.1:8188/prompt",
+          "prompt_graph": {
+            "1": {
+              "class_type": "CheckpointLoaderSimple",
+              "inputs": {
+                "ckpt_name": "ltx-video.safetensors"
+              }
+            },
+            "2": {
+              "class_type": "CLIPTextEncode",
+              "inputs": {
+                "text": "Cinematic commercial film shot, In-use demonstration of AuraPods Pro: adaptive noise cancelling that silences the city. Real hands, real environment, visible result. Camera: slow orbit. Lighting: low-key cinematic lighting, soft rim light, gentle haze. Lens: 35mm anamorphic, shallow depth of field. Colour grade: teal-and-amber film grade, lifted blacks. Product: AuraPods Pro (wireless earbuds), identical design in every shot. Photorealistic, smooth natural motion, 16:9 framing.",
+                "clip": [
+                  "1",
+                  1
+                ]
+              }
+            },
+            "3": {
+              "class_type": "CLIPTextEncode",
+              "inputs": {
+                "text": "watermark, on-screen text, subtitles, distorted hands, extra fingers, morphing logo, warped product, blurry, low quality, flickering, duplicate objects, deformed faces",
+                "clip": [
+                  "1",
+                  1
+                ]
+              }
+            },
+            "4": {
+              "class_type": "EmptyLTXVLatentVideo",
+              "inputs": {
+                "width": 1280,
+                "height": 720,
+                "length": 97,
+                "batch_size": 1
+              }
+            },
+            "5": {
+              "class_type": "KSampler",
+              "inputs": {
+                "seed": 320602893,
+                "steps": 30,
+                "cfg": 3.0,
+                "sampler_name": "euler",
+                "scheduler": "simple",
+                "denoise": 1.0,
+                "model": [
+                  "1",
+                  0
+                ],
+                "positive": [
+                  "2",
+                  0
+                ],
+                "negative": [
+                  "3",
+                  0
+                ],
+                "latent_image": [
+                  "4",
+                  0
+                ]
+              }
+            },
+            "6": {
+              "class_type": "VAEDecode",
+              "inputs": {
+                "samples": [
+                  "5",
+                  0
+                ],
+                "vae": [
+                  "1",
+                  2
+                ]
+              }
+            },
+            "7": {
+              "class_type": "SaveAnimatedWEBP",
+              "inputs": {
+                "images": [
+                  "6",
+                  0
+                ],
+                "fps": 24,
+                "filename_prefix": "scene_04"
+              }
+            }
+          },
+          "timeline": {
+            "start_seconds": 10.5,
+            "end_seconds": 14.5
+          }
+        },
+        {
+          "job_id": "scene-05-benefit",
+          "backend": "ltx_comfyui",
+          "submit_to": "POST http://127.0.0.1:8188/prompt",
+          "prompt_graph": {
+            "1": {
+              "class_type": "CheckpointLoaderSimple",
+              "inputs": {
+                "ckpt_name": "ltx-video.safetensors"
+              }
+            },
+            "2": {
+              "class_type": "CLIPTextEncode",
+              "inputs": {
+                "text": "Cinematic commercial film shot, In-use demonstration of AuraPods Pro: 40 hours of battery with the charging case. Real hands, real environment, visible result. Camera: slow dolly-in. Lighting: low-key cinematic lighting, soft rim light, gentle haze. Lens: 35mm anamorphic, shallow depth of field. Colour grade: teal-and-amber film grade, lifted blacks. Product: AuraPods Pro (wireless earbuds), identical design in every shot. Photorealistic, smooth natural motion, 16:9 framing.",
+                "clip": [
+                  "1",
+                  1
+                ]
+              }
+            },
+            "3": {
+              "class_type": "CLIPTextEncode",
+              "inputs": {
+                "text": "watermark, on-screen text, subtitles, distorted hands, extra fingers, morphing logo, warped product, blurry, low quality, flickering, duplicate objects, deformed faces",
+                "clip": [
+                  "1",
+                  1
+                ]
+              }
+            },
+            "4": {
+              "class_type": "EmptyLTXVLatentVideo",
+              "inputs": {
+                "width": 1280,
+                "height": 720,
+                "length": 109,
+                "batch_size": 1
+              }
+            },
+            "5": {
+              "class_type": "KSampler",
+              "inputs": {
+                "seed": 1306432602,
+                "steps": 30,
+                "cfg": 3.0,
+                "sampler_name": "euler",
+                "scheduler": "simple",
+                "denoise": 1.0,
+                "model": [
+                  "1",
+                  0
+                ],
+                "positive": [
+                  "2",
+                  0
+                ],
+                "negative": [
+                  "3",
+                  0
+                ],
+                "latent_image": [
+                  "4",
+                  0
+                ]
+              }
+            },
+            "6": {
+              "class_type": "VAEDecode",
+              "inputs": {
+                "samples": [
+                  "5",
+                  0
+                ],
+                "vae": [
+                  "1",
+                  2
+                ]
+              }
+            },
+            "7": {
+              "class_type": "SaveAnimatedWEBP",
+              "inputs": {
+                "images": [
+                  "6",
+                  0
+                ],
+                "fps": 24,
+                "filename_prefix": "scene_05"
+              }
+            }
+          },
+          "timeline": {
+            "start_seconds": 14.5,
+            "end_seconds": 19.0
+          }
+        },
+        {
+          "job_id": "scene-06-benefit",
+          "backend": "ltx_comfyui",
+          "submit_to": "POST http://127.0.0.1:8188/prompt",
+          "prompt_graph": {
+            "1": {
+              "class_type": "CheckpointLoaderSimple",
+              "inputs": {
+                "ckpt_name": "ltx-video.safetensors"
+              }
+            },
+            "2": {
+              "class_type": "CLIPTextEncode",
+              "inputs": {
+                "text": "Cinematic commercial film shot, In-use demonstration of AuraPods Pro: studio-clear calls with AI voice isolation. Real hands, real environment, visible result. Camera: tracking shot. Lighting: low-key cinematic lighting, soft rim light, gentle haze. Lens: 35mm anamorphic, shallow depth of field. Colour grade: teal-and-amber film grade, lifted blacks. Product: AuraPods Pro (wireless earbuds), identical design in every shot. Photorealistic, smooth natural motion, 16:9 framing.",
+                "clip": [
+                  "1",
+                  1
+                ]
+              }
+            },
+            "3": {
+              "class_type": "CLIPTextEncode",
+              "inputs": {
+                "text": "watermark, on-screen text, subtitles, distorted hands, extra fingers, morphing logo, warped product, blurry, low quality, flickering, duplicate objects, deformed faces",
+                "clip": [
+                  "1",
+                  1
+                ]
+              }
+            },
+            "4": {
+              "class_type": "EmptyLTXVLatentVideo",
+              "inputs": {
+                "width": 1280,
+                "height": 720,
+                "length": 109,
+                "batch_size": 1
+              }
+            },
+            "5": {
+              "class_type": "KSampler",
+              "inputs": {
+                "seed": 1987251316,
+                "steps": 30,
+                "cfg": 3.0,
+                "sampler_name": "euler",
+                "scheduler": "simple",
+                "denoise": 1.0,
+                "model": [
+                  "1",
+                  0
+                ],
+                "positive": [
+                  "2",
+                  0
+                ],
+                "negative": [
+                  "3",
+                  0
+                ],
+                "latent_image": [
+                  "4",
+                  0
+                ]
+              }
+            },
+            "6": {
+              "class_type": "VAEDecode",
+              "inputs": {
+                "samples": [
+                  "5",
+                  0
+                ],
+                "vae": [
+                  "1",
+                  2
+                ]
+              }
+            },
+            "7": {
+              "class_type": "SaveAnimatedWEBP",
+              "inputs": {
+                "images": [
+                  "6",
+                  0
+                ],
+                "fps": 24,
+                "filename_prefix": "scene_06"
+              }
+            }
+          },
+          "timeline": {
+            "start_seconds": 19.0,
+            "end_seconds": 23.5
+          }
+        },
+        {
+          "job_id": "scene-07-lifestyle",
+          "backend": "ltx_comfyui",
+          "submit_to": "POST http://127.0.0.1:8188/prompt",
+          "prompt_graph": {
+            "1": {
+              "class_type": "CheckpointLoaderSimple",
+              "inputs": {
+                "ckpt_name": "ltx-video.safetensors"
+              }
+            },
+            "2": {
+              "class_type": "CLIPTextEncode",
+              "inputs": {
+                "text": "Cinematic commercial film shot, busy commuters and remote workers enjoying the result in everyday life, relaxed and confident, AuraPods Pro naturally in frame. Camera: crane reveal. Lighting: low-key cinematic lighting, soft rim light, gentle haze. Lens: 35mm anamorphic, shallow depth of field. Colour grade: teal-and-amber film grade, lifted blacks. Product: AuraPods Pro (wireless earbuds), identical design in every shot. Photorealistic, smooth natural motion, 16:9 framing.",
+                "clip": [
+                  "1",
+                  1
+                ]
+              }
+            },
+            "3": {
+              "class_type": "CLIPTextEncode",
+              "inputs": {
+                "text": "watermark, on-screen text, subtitles, distorted hands, extra fingers, morphing logo, warped product, blurry, low quality, flickering, duplicate objects, deformed faces",
+                "clip": [
+                  "1",
+                  1
+                ]
+              }
+            },
+            "4": {
+              "class_type": "EmptyLTXVLatentVideo",
+              "inputs": {
+                "width": 1280,
+                "height": 720,
+                "length": 85,
+                "batch_size": 1
+              }
+            },
+            "5": {
+              "class_type": "KSampler",
+              "inputs": {
+                "seed": 1200257207,
+                "steps": 30,
+                "cfg": 3.0,
+                "sampler_name": "euler",
+                "scheduler": "simple",
+                "denoise": 1.0,
+                "model": [
+                  "1",
+                  0
+                ],
+                "positive": [
+                  "2",
+                  0
+                ],
+                "negative": [
+                  "3",
+                  0
+                ],
+                "latent_image": [
+                  "4",
+                  0
+                ]
+              }
+            },
+            "6": {
+              "class_type": "VAEDecode",
+              "inputs": {
+                "samples": [
+                  "5",
+                  0
+                ],
+                "vae": [
+                  "1",
+                  2
+                ]
+              }
+            },
+            "7": {
+              "class_type": "SaveAnimatedWEBP",
+              "inputs": {
+                "images": [
+                  "6",
+                  0
+                ],
+                "fps": 24,
+                "filename_prefix": "scene_07"
+              }
+            }
+          },
+          "timeline": {
+            "start_seconds": 23.5,
+            "end_seconds": 27.0
+          }
+        },
+        {
+          "job_id": "scene-08-cta",
+          "backend": "ltx_comfyui",
+          "submit_to": "POST http://127.0.0.1:8188/prompt",
+          "prompt_graph": {
+            "1": {
+              "class_type": "CheckpointLoaderSimple",
+              "inputs": {
+                "ckpt_name": "ltx-video.safetensors"
+              }
+            },
+            "2": {
+              "class_type": "CLIPTextEncode",
+              "inputs": {
+                "text": "Cinematic commercial film shot, End card: AuraPods Pro centred on brand background, logo space above, gentle light sweep, hold for readability. Camera: slow orbit. Lighting: low-key cinematic lighting, soft rim light, gentle haze. Lens: 35mm anamorphic, shallow depth of field. Colour grade: teal-and-amber film grade, lifted blacks. Product: AuraPods Pro (wireless earbuds), identical design in every shot. Photorealistic, smooth natural motion, 16:9 framing.",
+                "clip": [
+                  "1",
+                  1
+                ]
+              }
+            },
+            "3": {
+              "class_type": "CLIPTextEncode",
+              "inputs": {
+                "text": "watermark, on-screen text, subtitles, distorted hands, extra fingers, morphing logo, warped product, blurry, low quality, flickering, duplicate objects, deformed faces",
+                "clip": [
+                  "1",
+                  1
+                ]
+              }
+            },
+            "4": {
+              "class_type": "EmptyLTXVLatentVideo",
+              "inputs": {
+                "width": 1280,
+                "height": 720,
+                "length": 73,
+                "batch_size": 1
+              }
+            },
+            "5": {
+              "class_type": "KSampler",
+              "inputs": {
+                "seed": 1151100095,
+                "steps": 30,
+                "cfg": 3.0,
+                "sampler_name": "euler",
+                "scheduler": "simple",
+                "denoise": 1.0,
+                "model": [
+                  "1",
+                  0
+                ],
+                "positive": [
+                  "2",
+                  0
+                ],
+                "negative": [
+                  "3",
+                  0
+                ],
+                "latent_image": [
+                  "4",
+                  0
+                ]
+              }
+            },
+            "6": {
+              "class_type": "VAEDecode",
+              "inputs": {
+                "samples": [
+                  "5",
+                  0
+                ],
+                "vae": [
+                  "1",
+                  2
+                ]
+              }
+            },
+            "7": {
+              "class_type": "SaveAnimatedWEBP",
+              "inputs": {
+                "images": [
+                  "6",
+                  0
+                ],
+                "fps": 24,
+                "filename_prefix": "scene_08"
+              }
+            }
+          },
+          "timeline": {
+            "start_seconds": 27.0,
+            "end_seconds": 30.0
+          }
+        }
+      ]
+    },
+    "hosted_api": {
+      "notes": {
+        "model": "Any hosted text-to-video API (bring your own key)",
+        "license": "Per provider terms",
+        "hardware": "None locally; you pay per generated second.",
+        "notes": "Generic payload shape \u2014 map field names to your provider's API. No keys are stored by AdFilm AI."
+      },
+      "jobs": [
+        {
+          "job_id": "scene-01-hook",
+          "backend": "hosted_api",
+          "endpoint": "https://YOUR-PROVIDER.example/v1/text-to-video",
+          "method": "POST",
+          "payload": {
+            "prompt": "Cinematic commercial film shot, Extreme close-up on AuraPods Pro in dramatic light; a hand reaches in and the world around it falls silent. Camera: slow dolly-in. Lighting: low-key cinematic lighting, soft rim light, gentle haze. Lens: 35mm anamorphic, shallow depth of field. Colour grade: teal-and-amber film grade, lifted blacks. Product: AuraPods Pro (wireless earbuds), identical design in every shot. Photorealistic, smooth natural motion, 16:9 framing.",
+            "negative_prompt": "watermark, on-screen text, subtitles, distorted hands, extra fingers, morphing logo, warped product, blurry, low quality, flickering, duplicate objects, deformed faces",
+            "duration_seconds": 2.5,
+            "aspect_ratio": "16:9",
+            "seed": 307596795
+          },
+          "timeline": {
+            "start_seconds": 0.0,
+            "end_seconds": 2.5
+          }
+        },
+        {
+          "job_id": "scene-02-problem",
+          "backend": "hosted_api",
+          "endpoint": "https://YOUR-PROVIDER.example/v1/text-to-video",
+          "method": "POST",
+          "payload": {
+            "prompt": "Cinematic commercial film shot, busy commuters and remote workers struggling with the old way \u2014 frustrated, distracted, losing time. Camera: tracking shot. Lighting: low-key cinematic lighting, soft rim light, gentle haze. Lens: 35mm anamorphic, shallow depth of field. Colour grade: teal-and-amber film grade, lifted blacks. Product: AuraPods Pro (wireless earbuds), identical design in every shot. Photorealistic, smooth natural motion, 16:9 framing.",
+            "negative_prompt": "watermark, on-screen text, subtitles, distorted hands, extra fingers, morphing logo, warped product, blurry, low quality, flickering, duplicate objects, deformed faces",
+            "duration_seconds": 4.0,
+            "aspect_ratio": "16:9",
+            "seed": 2132179747
+          },
+          "timeline": {
+            "start_seconds": 2.5,
+            "end_seconds": 6.5
+          }
+        },
+        {
+          "job_id": "scene-03-reveal",
+          "backend": "hosted_api",
+          "endpoint": "https://YOUR-PROVIDER.example/v1/text-to-video",
+          "method": "POST",
+          "payload": {
+            "prompt": "Cinematic commercial film shot, AuraPods Pro revealed hero-style on a clean surface, light sweeping across its finish as the camera pushes in. Camera: crane reveal. Lighting: low-key cinematic lighting, soft rim light, gentle haze. Lens: 35mm anamorphic, shallow depth of field. Colour grade: teal-and-amber film grade, lifted blacks. Product: AuraPods Pro (wireless earbuds), identical design in every shot. Photorealistic, smooth natural motion, 16:9 framing.",
+            "negative_prompt": "watermark, on-screen text, subtitles, distorted hands, extra fingers, morphing logo, warped product, blurry, low quality, flickering, duplicate objects, deformed faces",
+            "duration_seconds": 4.0,
+            "aspect_ratio": "16:9",
+            "seed": 971848932
+          },
+          "timeline": {
+            "start_seconds": 6.5,
+            "end_seconds": 10.5
+          }
+        },
+        {
+          "job_id": "scene-04-benefit",
+          "backend": "hosted_api",
+          "endpoint": "https://YOUR-PROVIDER.example/v1/text-to-video",
+          "method": "POST",
+          "payload": {
+            "prompt": "Cinematic commercial film shot, In-use demonstration of AuraPods Pro: adaptive noise cancelling that silences the city. Real hands, real environment, visible result. Camera: slow orbit. Lighting: low-key cinematic lighting, soft rim light, gentle haze. Lens: 35mm anamorphic, shallow depth of field. Colour grade: teal-and-amber film grade, lifted blacks. Product: AuraPods Pro (wireless earbuds), identical design in every shot. Photorealistic, smooth natural motion, 16:9 framing.",
+            "negative_prompt": "watermark, on-screen text, subtitles, distorted hands, extra fingers, morphing logo, warped product, blurry, low quality, flickering, duplicate objects, deformed faces",
+            "duration_seconds": 4.0,
+            "aspect_ratio": "16:9",
+            "seed": 320602893
+          },
+          "timeline": {
+            "start_seconds": 10.5,
+            "end_seconds": 14.5
+          }
+        },
+        {
+          "job_id": "scene-05-benefit",
+          "backend": "hosted_api",
+          "endpoint": "https://YOUR-PROVIDER.example/v1/text-to-video",
+          "method": "POST",
+          "payload": {
+            "prompt": "Cinematic commercial film shot, In-use demonstration of AuraPods Pro: 40 hours of battery with the charging case. Real hands, real environment, visible result. Camera: slow dolly-in. Lighting: low-key cinematic lighting, soft rim light, gentle haze. Lens: 35mm anamorphic, shallow depth of field. Colour grade: teal-and-amber film grade, lifted blacks. Product: AuraPods Pro (wireless earbuds), identical design in every shot. Photorealistic, smooth natural motion, 16:9 framing.",
+            "negative_prompt": "watermark, on-screen text, subtitles, distorted hands, extra fingers, morphing logo, warped product, blurry, low quality, flickering, duplicate objects, deformed faces",
+            "duration_seconds": 4.5,
+            "aspect_ratio": "16:9",
+            "seed": 1306432602
+          },
+          "timeline": {
+            "start_seconds": 14.5,
+            "end_seconds": 19.0
+          }
+        },
+        {
+          "job_id": "scene-06-benefit",
+          "backend": "hosted_api",
+          "endpoint": "https://YOUR-PROVIDER.example/v1/text-to-video",
+          "method": "POST",
+          "payload": {
+            "prompt": "Cinematic commercial film shot, In-use demonstration of AuraPods Pro: studio-clear calls with AI voice isolation. Real hands, real environment, visible result. Camera: tracking shot. Lighting: low-key cinematic lighting, soft rim light, gentle haze. Lens: 35mm anamorphic, shallow depth of field. Colour grade: teal-and-amber film grade, lifted blacks. Product: AuraPods Pro (wireless earbuds), identical design in every shot. Photorealistic, smooth natural motion, 16:9 framing.",
+            "negative_prompt": "watermark, on-screen text, subtitles, distorted hands, extra fingers, morphing logo, warped product, blurry, low quality, flickering, duplicate objects, deformed faces",
+            "duration_seconds": 4.5,
+            "aspect_ratio": "16:9",
+            "seed": 1987251316
+          },
+          "timeline": {
+            "start_seconds": 19.0,
+            "end_seconds": 23.5
+          }
+        },
+        {
+          "job_id": "scene-07-lifestyle",
+          "backend": "hosted_api",
+          "endpoint": "https://YOUR-PROVIDER.example/v1/text-to-video",
+          "method": "POST",
+          "payload": {
+            "prompt": "Cinematic commercial film shot, busy commuters and remote workers enjoying the result in everyday life, relaxed and confident, AuraPods Pro naturally in frame. Camera: crane reveal. Lighting: low-key cinematic lighting, soft rim light, gentle haze. Lens: 35mm anamorphic, shallow depth of field. Colour grade: teal-and-amber film grade, lifted blacks. Product: AuraPods Pro (wireless earbuds), identical design in every shot. Photorealistic, smooth natural motion, 16:9 framing.",
+            "negative_prompt": "watermark, on-screen text, subtitles, distorted hands, extra fingers, morphing logo, warped product, blurry, low quality, flickering, duplicate objects, deformed faces",
+            "duration_seconds": 3.5,
+            "aspect_ratio": "16:9",
+            "seed": 1200257207
+          },
+          "timeline": {
+            "start_seconds": 23.5,
+            "end_seconds": 27.0
+          }
+        },
+        {
+          "job_id": "scene-08-cta",
+          "backend": "hosted_api",
+          "endpoint": "https://YOUR-PROVIDER.example/v1/text-to-video",
+          "method": "POST",
+          "payload": {
+            "prompt": "Cinematic commercial film shot, End card: AuraPods Pro centred on brand background, logo space above, gentle light sweep, hold for readability. Camera: slow orbit. Lighting: low-key cinematic lighting, soft rim light, gentle haze. Lens: 35mm anamorphic, shallow depth of field. Colour grade: teal-and-amber film grade, lifted blacks. Product: AuraPods Pro (wireless earbuds), identical design in every shot. Photorealistic, smooth natural motion, 16:9 framing.",
+            "negative_prompt": "watermark, on-screen text, subtitles, distorted hands, extra fingers, morphing logo, warped product, blurry, low quality, flickering, duplicate objects, deformed faces",
+            "duration_seconds": 3.0,
+            "aspect_ratio": "16:9",
+            "seed": 1151100095
+          },
+          "timeline": {
+            "start_seconds": 27.0,
+            "end_seconds": 30.0
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,13 @@
+AuraPods Pro — Voiceover Script
+Tone: cinematic | Duration: 30s | Words: 59/75 budget (~150 wpm)
+
+[000.0s–002.5s] (The Hook) What if wireless earbuds finally felt effortless?
+[002.5s–006.5s] (The Problem) You know the frustration. The old way slows you down.
+[006.5s–010.5s] (The Reveal) Meet AuraPods Pro. Built for busy commuters and remote workers.
+[010.5s–014.5s] (Benefit 1) Adaptive noise cancelling that silences the city.
+[014.5s–019.0s] (Benefit 2) 40 hours of battery with the charging case.
+[019.0s–023.5s] (Benefit 3) Studio-clear calls with AI voice isolation.
+[023.5s–027.0s] (The Payoff) This is what effortless feels like.
+[027.0s–030.0s] (Call to Action) AuraPods Pro. Order yours today.
+
+Music: slow-building cinematic strings with a soft pulse
