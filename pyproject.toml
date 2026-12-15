@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "adfilm-ai"
+version = "0.1.0"
+description = "Product brief to cinematic ad campaign package for open text-to-video backends (Wan 2.2, LTX via ComfyUI, hosted APIs)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Ahmad Faraz Khan" }]
+keywords = ["generative-ai", "text-to-video", "wan2.2", "ltx-video", "comfyui",
+            "advertising", "storyboard", "prompt-engineering"]
+dependencies = []
+
+[project.scripts]
+adfilm = "adfilm.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
